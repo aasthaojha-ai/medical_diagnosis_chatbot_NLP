@@ -1,0 +1,6 @@
+streamlit
+torch
+nltk
+numpy
+pandas
+scikit-learn
